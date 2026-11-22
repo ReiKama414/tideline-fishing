@@ -1,0 +1,78 @@
+[
+  {
+    "file": "sand_albedo.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_diff_1k.jpg",
+    "page": "https://polyhaven.com/a/coast_sand_01",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "sand_normal.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_nor_gl_1k.jpg",
+    "page": "https://polyhaven.com/a/coast_sand_01",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "rock_albedo.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cliff_side/cliff_side_diff_1k.jpg",
+    "page": "https://polyhaven.com/a/cliff_side",
+    "authors": [
+      "James Ray Cock",
+      "Jenelle van Heerden",
+      "Dario Barresi"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "rock_normal.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cliff_side/cliff_side_nor_gl_1k.jpg",
+    "page": "https://polyhaven.com/a/cliff_side",
+    "authors": [
+      "James Ray Cock",
+      "Jenelle van Heerden",
+      "Dario Barresi"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "grass_albedo.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+    "page": "https://polyhaven.com/a/aerial_grass_rock",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "grass_normal.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg",
+    "page": "https://polyhaven.com/a/aerial_grass_rock",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "wood_albedo.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_05/brown_planks_05_diff_1k.jpg",
+    "page": "https://polyhaven.com/a/brown_planks_05",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "wood_normal.webp",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_05/brown_planks_05_nor_gl_1k.jpg",
+    "page": "https://polyhaven.com/a/brown_planks_05",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0"
+  }
+]
